@@ -53,7 +53,7 @@ while True:
                  os.remove("chash_file_name_check.txt")
                  os.remove("chash_file_name_check12.txt")
                  print("Do you want to continue:")
-                  print("1.Yes")
+                 print("1.Yes")
                  print("2.No")
                  user_input2=input("Please enter your choice(1-0) :")
                  if user_input2 == "1":
@@ -62,9 +62,17 @@ while True:
                     break
                else :
                    print("FILE DOSE NOT FOUND IN !!!! MAKE SURE THE PATH IS CORRECT")
-                   continue
+                  
+                   user_input9=input("Press Enter To contuinue or 0 to exit:")
+                   if user_input9 == "0" :
+                     break
+                   else:    
+                     continue
+
              
   elif user_input1 == "0":
+         break
+         os.system("clear")
          os.system("exit")
               
     
